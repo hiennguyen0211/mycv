@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV - Hiển Nguyễn | Talent Acquisition Specialist">
+  <title>Hiển Nguyễn — Talent Acquisition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="toolbar no-print" role="toolbar" aria-label="Công cụ CV">
+    <button type="button" id="btn-print" class="btn" aria-label="In hoặc lưu PDF">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+        <rect x="6" y="14" width="12" height="8"/>
+      </svg>
+      In / Lưu PDF
+    </button>
+    <button type="button" id="btn-copy-email" class="btn btn-secondary" aria-label="Sao chép email">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="9" y="9" width="13" height="13" rx="2"/>
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+      </svg>
+      <span id="copy-label">Sao chép email</span>
+    </button>
+  </div>
+
+  <main class="cv" id="cv">
+    <header class="cv-header">
+      <h1 class="cv-name">Hiển Nguyễn</h1>
+      <p class="cv-title">Talent Acquisition Specialist</p>
+    </header>
+
+    <section class="cv-section" aria-labelledby="personal-info">
+      <h2 id="personal-info" class="section-title">Thông tin cá nhân</h2>
+      <ul class="info-list">
+        <li>
+          <span class="info-label">Email</span>
+          <a href="mailto:hiennguyen02112000@email.com" id="email-link">hiennguyen02112000@email.com</a>
+        </li>
+        <li>
+          <span class="info-label">Điện thoại</span>
+          <a href="tel:+84961970576">(+84) 961 970 576</a>
+        </li>
+        <li>
+          <span class="info-label">Địa chỉ</span>
+          <span>Hà Nội, Việt Nam</span>
+        </li>
+        <li>
+          <span class="info-label">LinkedIn</span>
+          <a href="https://linkedin.com/in/hiennguyen" target="_blank" rel="noopener noreferrer">linkedin.com/in/hiennguyen</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section" aria-labelledby="objective">
+      <h2 id="objective" class="section-title">Mục tiêu / Giá trị</h2>
+      <p class="section-text">
+        Chuyên viên Talent Acquisition với 4 năm kinh nghiệm tại doanh nghiệp ITO, tập trung xây dựng pipeline nhân sự chất lượng cao cho các vị trí kỹ thuật và vận hành. Cam kết mang lại trải nghiệm tuyển dụng minh bạch, tốc độ và đúng nhu cầu kinh doanh.
+      </p>
+      <ul class="value-list">
+        <li><strong>Data-driven:</strong> Ra quyết định dựa trên số liệu funnel, time-to-fill và quality-of-hire.</li>
+        <li><strong>Employer branding:</strong> Truyền tải giá trị công ty một cách nhất quán trên mọi touchpoint ứng viên.</li>
+        <li><strong>Stakeholder partnership:</strong> Đồng hành cùng hiring manager để chuẩn hóa JD, scorecard và quy trình phỏng vấn.</li>
+        <li><strong>Candidate experience:</strong> Duy trì NPS ứng viên cao thông qua phản hồi kịp thời và giao tiếp chuyên nghiệp.</li>
+      </ul>
+    </section>
+
+    <section class="cv-section" aria-labelledby="experience">
+      <h2 id="experience" class="section-title">Kinh nghiệm</h2>
+
+      <article class="experience-item">
+        <div class="experience-header">
+          <div class="experience-left">
+            <h3 class="company-name">Công ty ITO — Hà Nội</h3>
+            <p class="role-name">Talent Acquisition Specialist</p>
+          </div>
+          <div class="experience-right">
+            <time datetime="2024-06">06/2024</time>
+            <span class="date-sep">—</span>
+            <time datetime="2026-06">Hiện tại</time>
+          </div>
+        </div>
+        <p class="company-meta">Quy mô ~130 nhân sự · Outsourcing &amp; phát triển phần mềm</p>
+        <ul class="achievement-list">
+          <li>
+            Tuyển dụng trung bình <strong>8–12 vị trí/tháng</strong> (Developer, QA, BA, PM) với <strong>time-to-fill 28 ngày</strong>, giảm 22% so với năm trước.
+          </li>
+          <li>
+            Xây dựng talent pool <strong>2.400+ hồ sơ</strong> có tag và phân loại theo stack/kỹ năng; tỷ lệ fill từ pool nội bộ đạt <strong>35%</strong>.
+          </li>
+          <li>
+            Triển khai quy trình screening 2 vòng (HR + technical) và bộ câu hỏi chuẩn hóa; giảm <strong>offer decline rate từ 18% xuống 9%</strong>.
+          </li>
+          <li>
+            Phối hợp 6 hiring manager để cập nhật JD và scorecard; <strong>quality-of-hire score</strong> (đánh giá sau 90 ngày) tăng từ 3.6 lên <strong>4.2/5</strong>.
+          </li>
+          <li>
+            Tổ chức <strong>4 career talk &amp; referral campaign/năm</strong>; employee referral đóng góp <strong>28% tổng hire</strong>, tiết kiệm ~15% chi phí sourcing.
+          </li>
+          <li>
+            Theo dõi dashboard KPI hàng tuần (source mix, conversion rate, cost-per-hire); <strong>cost-per-hire giảm 12%</strong> trong 12 tháng.
+          </li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-header">
+          <div class="experience-left">
+            <h3 class="company-name">Công ty ITO — Hà Nội</h3>
+            <p class="role-name">HR Executive (Recruitment focus)</p>
+          </div>
+          <div class="experience-right">
+            <time datetime="2022-06">06/2022</time>
+            <span class="date-sep">—</span>
+            <time datetime="2024-05">05/2024</time>
+          </div>
+        </div>
+        <p class="company-meta">Quy mô ~130 nhân sự · Outsourcing &amp; phát triển phần mềm</p>
+        <ul class="achievement-list">
+          <li>
+            Hỗ trợ end-to-end tuyển dụng cho <strong>50+ vị trí/năm</strong>; duy trì pipeline ổn định cho team kỹ thuật junior–mid level.
+          </li>
+          <li>
+            Quản lý đăng tuyển trên TopCV, VietnamWorks, LinkedIn; tăng <strong>application rate 30%</strong> nhờ tối ưu JD và A/B test tiêu đề.
+          </li>
+          <li>
+            Chuẩn hóa quy trình onboarding tuyển dụng (offer letter, background check, ngày onboard); rút ngắn <strong>time-to-start từ 14 xuống 10 ngày</strong>.
+          </li>
+          <li>
+            Xây dựng báo cáo funnel hàng tháng cho Ban Giám đốc; hỗ trợ lập kế hoạch headcount theo quý với độ chính xác <strong>±5%</strong>.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section" aria-labelledby="education">
+      <h2 id="education" class="section-title">Trường học</h2>
+
+      <article class="education-item">
+        <div class="experience-header">
+          <div class="experience-left">
+            <h3 class="company-name">ULSA — Hà Nội</h3>
+            <p class="role-name">Cử nhân Quản trị Nhân sự (HRM)</p>
+          </div>
+          <div class="experience-right">
+            <time datetime="2016">2016</time>
+            <span class="date-sep">—</span>
+            <time datetime="2020">2020</time>
+          </div>
+        </div>
+        <ul class="achievement-list">
+          <li>Chuyên ngành: Quản trị Nhân sự (Human Resource Management).</li>
+          <li>Đề tài tốt nghiệp: <em>Ứng dụng employer branding trong tuyển dụng nhân sự IT tại doanh nghiệp vừa và nhỏ.</em></li>
+          <li>Hoạt động: Thành viên CLB Kỹ năng mềm &amp; Giao tiếp — tổ chức workshop phỏng vấn mô phỏng.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section" aria-labelledby="skills">
+      <h2 id="skills" class="section-title">Kỹ năng bổ sung</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Tuyển dụng</h4>
+          <p>Full-cycle recruiting · Sourcing · Employer branding · Campus &amp; referral programs</p>
+        </div>
+        <div class="skill-group">
+          <h4>Công cụ</h4>
+          <p>ATS (Greenhouse, internal) · LinkedIn Recruiter · Excel · Google Workspace · Power BI</p>
+        </div>
+        <div class="skill-group">
+          <h4>Ngôn ngữ</h4>
+          <p>Tiếng Việt (bản ngữ) · Tiếng Anh (TOEIC 780 — giao tiếp công việc)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
